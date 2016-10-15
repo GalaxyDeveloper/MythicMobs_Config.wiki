@@ -1,1 +1,1 @@
-## Mythic Code Wiki 
+Welcome to the Mythical Code Wiki!!!
