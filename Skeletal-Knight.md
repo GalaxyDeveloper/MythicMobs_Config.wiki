@@ -1,1 +1,1 @@
-2ewcw
+The ***Skeletal Knight*** is a mythical mob that belongs in the ***Skeleton Army***
